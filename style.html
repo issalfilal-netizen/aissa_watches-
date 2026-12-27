@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <div class="A">
+        <img class="img im" src="header1.png" alt="">
+        <a href="page01.html">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="page.men.html">Men</a>
+        <a href="page.women.html">Women</a>
+        <a href="style.html" class="img" aria-label="Panier">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 7h12l1 13H5L6 7z" />
+                <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+            </svg>
+        </a>
+    </div>
+    <h1>Cart & Checkbout</h1>
+    <section class="all">
+        <div class="type-watche">
+            <h2 class="Your-Cart">Your Cart</h2>
+            <hr>
+            <div class="content-a">
+                <div class="men-watche">
+
+                </div>
+
+
+                <div class="a">
+                    <h3>TEMPORAL Cobalt Chrono</h3>
+                    <p>42mm case, alligator strap</p>
+                    <h2><i>200$</i></h2>
+                    <span class="opera"> - </span>
+                    <span class="opera"> 1 </span>
+                    <span class="opera"> +
+                    </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <span><strong>200$</strong></span>
+                </div>
+
+
+            </div>
+            <hr>
+            <div class="content-a">
+                <div class="women-watche">
+
+                </div>
+
+                <div class="a">
+                    <h3>Temporal Ceramique Rose</h3>
+                    <h2><i>150$</i></h2>
+                    <span class="opera"> - </span>
+                    <span class="opera"> 1 </span>
+                    <span class="opera"> +
+                    </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <span><strong>150$</strong></span>
+                </div>
+            </div>
+
+        </div>
+        <hr>
+
+        <div class="formulaire">
+            <form action="mircial.html" method="get">
+                <h2>Paiement & Livraison</h2>
+                <hr>
+                <label>1.Adresse de Livraison</label>
+                <br>
+                <input type="text" maxlength="15" required placeholder="First-Name" class="text">
+                <input type="text" maxlength="15" required placeholder="Last-Name" class="text">
+                <br>
+                <input type="text" placeholder="Address" required class="lieu" maxlength="30px">
+                <br>
+                <input type="tel" placeholder="Phone" maxlength="10" required class="lieu">
+                <br>
+                <label for="">2.Methode de Livraison</label>
+                <br>
+                <div class="livraison">
+                    <input type="radio" name="type" id="gratuite" required>
+                    <label for="gratuite"><span>Standard (Gratuite)</span></label>
+                </div>
+                <br>
+                <div class="livraison-expr">
+                    <input type="radio" name="type" id="express" required>
+                    <label for="express"><span>Express (24h - 10$)</span></label>
+                </div>
+                <br>
+                <label for="">Methode de Paiement</label>
+                <div class="paiement">
+                    <div class="type-paiement">
+                        <input type="radio" name="card" id="card">
+                        <label for="card">Cart</label>
+                        <img src="visa.jpeg" alt="card" class="image">
+                        <img src="mastercard.jpeg" alt="card" class="image">
+                    </div>
+                    <div class="cart-credit">
+                        <input type="tel" maxlength="16" required placeholder="Card Number" class="card-number">
+                        <br>
+                        <input type="text" placeholder="MM/YY" maxlength="5" required class="date-cart">
+                        <input type="tel" maxlength="3" required placeholder="CVC" class="number-cvc">
+
+                    </div>
+                </div>
+                <hr>
+                <div class="price">
+                    <label for="Subtotal">Subtotal</label>
+                    <p><strong>350$</strong></p>
+                </div>
+                <div class="price-shop">
+                    <label for="Shipping">Shipping</label>
+                    <p><strong>1$</strong></p>
+                </div>
+                <hr>
+                <div class="price-total">
+                    <label for="">Total (incl.tax)</label>
+                    <p><strong>351$</strong></p>
+                </div>
+
+                <input type="submit" class="btn" value="Confrim Order"  >
+            </form>
+        </div>
+    </section>
+    <footer>
+        <span>©TEMPORAL</span>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="">Men</a>
+        <a href="">Women</a>
+        <a class="a2" href="">social media</a>
+    </footer>
+</body>
+
+</html>
